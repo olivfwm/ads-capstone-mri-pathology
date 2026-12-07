@@ -1,0 +1,10 @@
+# Python 3.11. Install PyTorch for your CUDA version first, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+nnunetv2
+numpy
+scipy
+pandas
+scikit-learn
+scikit-image
+nibabel
+matplotlib
