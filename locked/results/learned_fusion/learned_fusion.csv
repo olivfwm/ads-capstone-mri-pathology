@@ -1,0 +1,15 @@
+model,AUC [95% CI],minus locked fusion,DeLong p,note
+MRI alone (locked),"0.680 [0.524, 0.837]",-0.086,0.319,
+Pathology alone (locked),"0.705 [0.549, 0.861]",-0.062,0.174,
+Fixed fusion (locked),"0.767 [0.624, 0.910]",reference,,mean of log-odds
+Fitted weights,"0.695 [0.537, 0.854]",-0.071,0.003,"logistic regression on the two log-odds, fitted on the other folds"
+CL-s2sd-trainfeat: MRI alone,"0.436 [0.264, 0.609]",-0.331,0.001,Dhanush head 'max | LR_innerCV'
+CL-s2sd-trainfeat: fixed fusion with final pathology,"0.633 [0.466, 0.801]",-0.133,0.019,same rule as locked
+CL-s2sd: MRI alone,"0.476 [0.305, 0.647]",-0.291,0.008,Dhanush head 'max | LR_innerCV'
+CL-s2sd: fixed fusion with final pathology,"0.662 [0.501, 0.822]",-0.105,0.066,same rule as locked
+CL-std: MRI alone,"0.645 [0.480, 0.809]",-0.122,0.241,Dhanush head 'max | LR_innerCV'
+CL-std: fixed fusion with final pathology,"0.789 [0.651, 0.927]",+0.023,0.609,same rule as locked
+CL-sup: MRI alone,"0.605 [0.439, 0.772]",-0.162,0.058,Dhanush head 'max | LR_innerCV'
+CL-sup: fixed fusion with final pathology,"0.716 [0.553, 0.879]",-0.051,0.116,same rule as locked
+original: MRI alone,"0.660 [0.501, 0.818]",-0.107,0.248,Dhanush head 'max | LR_innerCV'
+original: fixed fusion with final pathology,"0.771 [0.633, 0.909]",+0.004,0.882,same rule as locked

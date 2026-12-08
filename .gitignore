@@ -18,3 +18,18 @@ encoders_v1/
 .ipynb_checkpoints/
 __pycache__/
 .DS_Store
+
+# Added before the final push
+exclude_cases.txt
+*.h5
+*.pt
+*.pth
+*.npy
+predictions.csv
+oof_predictions.csv
+lopo.csv
+summary.json
+cache_*.npz
+logs/
+hf_cache/
+qc/

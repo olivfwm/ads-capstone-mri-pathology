@@ -61,7 +61,7 @@ unparsed = master[master.grade_group.isna()]
 print(f"{len(unparsed)} tumors with unparsed Gleason scores:")
 print(unparsed[[M_IRB, M_CASE, M_CANCER, M_GLEASON]])
 
-# 4. Mark which tumors were outlined on MRI. Case names look like "irb13_pat104";
+# 4. Mark which tumors were outlined on MRI. Case names look like "irb13_pat001";
 #    the drawn column lists cancer numbers like "1,2".
 outlined, drawn_cases = set(), set()
 for _, r in drawn.iterrows():

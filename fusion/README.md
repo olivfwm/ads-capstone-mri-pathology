@@ -8,7 +8,7 @@ Trains three logistic regressions on the same patient-level split (MRI only, pat
 
 **Status:** runs in demo mode (`DEMO = True`) on synthetic lesions shaped like the cohort. Demo numbers only confirm the pipeline runs.
 
-**Interface.** Every input is keyed by `lesion_id = irb{IRB}_pat{case}_c{cancer_number}`, e.g. `irb13_pat109_c1`.
+**Interface.** Every input is keyed by `lesion_id = irb{IRB}_pat{case}_c{cancer_number}`, e.g. `irb13_pat001_c1`.
 
 | Input | Format | Content |
 | --- | --- | --- |
